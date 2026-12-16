@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-204657-93FB-DivergingDisjointRepresentationCountForcesMinimalBasis",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5843584b95e7a7cea8e3e66a52adae24a4f35b8cd5c25d352f57434020ec7ec6",
+      "source": {
+        "revision": "cb4b58c1ae359aa8912a19f66b293bda9c6a2465",
+        "path": "README.md",
+        "sha256": "b1a4deaac19c661186a815e81429988a81d2929da91adee612b9ae2f15e0306f",
+        "authors": [
+          "Paul Erdős",
+          "Melvyn B. Nathanson"
+        ],
+        "locator": "Section 3, Open Problems, item 3, printed and PDF p. 8, the old question on divergence including order two.",
+        "prior_credit": "Erdős and Nathanson restated this old question in 1988. Daniel Larsen and Michael Larsen's 2026 counterexample to the order-two case refutes the universal assertion."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $h\\ge 2$, does every asymptotic basis $A$ of order $h$ satisfying $f_A(n)\\to+\\infty$ as $n\\to+\\infty$ contain a minimal asymptotic basis of order $h$?",
+          "title": "Minimal asymptotic bases from a diverging number of disjoint representations",
+          "value": "The target records the full range of orders in the old question and expresses divergence by a family of any prescribed finite size for every sufficiently large integer. The known counterexample applies at order two."
+        },
+        "zh": {
+          "statement": "对每个整数 $h\\ge 2$，若 $h$ 阶渐近加法基 $A$ 满足 $f_A(n)\\to+\\infty$（当 $n\\to+\\infty$），那么 $A$ 是否必含一个 $h$ 阶极小渐近加法基？",
+          "title": "由互不相交表示数趋于无穷保证极小渐近加法基",
+          "value": "目标保留旧问题的阶数范围。趋于无穷表示对任意给定的有限大小，每个充分大的整数都能选出相应数量、两两不相交的表示。已知反例适用于二阶。"
+        }
+      }
+    }
+  }
 }
